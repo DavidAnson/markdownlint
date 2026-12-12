@@ -106,6 +106,10 @@ Not a link, just [ text in ] brackets
 
 Images are ![ not links ](image.jpg)
 
+[non-breaking space ](unused) {MD039}
+
+[ non-breaking space](unused) {MD039}
+
 <!-- markdownlint-configure-file {
   "descriptive-link-text": false
 } -->

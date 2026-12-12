@@ -64921,6 +64921,46 @@ exports[`markdownlint-test-scenarios.mjs > spaces_inside_link_text.md 1`] = `
         "deleteCount": 1
       },
       "severity": "error"
+    },
+    {
+      "lineNumber": 109,
+      "ruleNames": [
+        "MD039",
+        "no-space-in-links"
+      ],
+      "ruleDescription": "Spaces inside link text",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md039.md",
+      "errorDetail": null,
+      "errorContext": "[non-breaking space ]",
+      "errorRange": [
+        20,
+        1
+      ],
+      "fixInfo": {
+        "editColumn": 20,
+        "deleteCount": 1
+      },
+      "severity": "error"
+    },
+    {
+      "lineNumber": 111,
+      "ruleNames": [
+        "MD039",
+        "no-space-in-links"
+      ],
+      "ruleDescription": "Spaces inside link text",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md039.md",
+      "errorDetail": null,
+      "errorContext": "[ non-breaking space]",
+      "errorRange": [
+        2,
+        1
+      ],
+      "fixInfo": {
+        "editColumn": 2,
+        "deleteCount": 1
+      },
+      "severity": "error"
     }
   ],
   "fixed": [
@@ -65031,6 +65071,10 @@ exports[`markdownlint-test-scenarios.mjs > spaces_inside_link_text.md 1`] = `
     "Not a link, just [ text in ] brackets",
     "",
     "Images are ![ not links ](image.jpg)",
+    "",
+    "[non-breaking space](unused) {MD039}",
+    "",
+    "[non-breaking space](unused) {MD039}",
     "",
     "<!-- markdownlint-configure-file {",
     "  \\"descriptive-link-text\\": false",
