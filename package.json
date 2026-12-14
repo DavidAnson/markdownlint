@@ -82,7 +82,7 @@
     "@stylistic/eslint-plugin": "6.0.1",
     "ajv": "8.20.0",
     "character-entities": "2.0.2",
-    "concurrently": "10.0.7",
+    "concurrently": "10.1.0",
     "cross-env": "10.1.0",
     "eslint-node-test": "1.0.1",
     "eslint-package-json": "3.0.0",
