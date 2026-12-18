@@ -43441,6 +43441,256 @@ exports[`markdownlint-test-scenarios.mjs > long-lines-long-reference-definitions
 }
 `;
 
+exports[`markdownlint-test-scenarios.mjs > long-lines-math-blocks-default.md 1`] = `
+{
+  "errors": [
+    {
+      "lineNumber": 3,
+      "ruleNames": [
+        "MD013",
+        "line-length"
+      ],
+      "ruleDescription": "Line length",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md013.md",
+      "errorDetail": "Expected: 80; Actual: 92",
+      "errorContext": null,
+      "errorRange": [
+        81,
+        12
+      ],
+      "fixInfo": null,
+      "severity": "error"
+    },
+    {
+      "lineNumber": 6,
+      "ruleNames": [
+        "MD013",
+        "line-length"
+      ],
+      "ruleDescription": "Line length",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md013.md",
+      "errorDetail": "Expected: 80; Actual: 106",
+      "errorContext": null,
+      "errorRange": [
+        81,
+        26
+      ],
+      "fixInfo": null,
+      "severity": "error"
+    },
+    {
+      "lineNumber": 11,
+      "ruleNames": [
+        "MD013",
+        "line-length"
+      ],
+      "ruleDescription": "Line length",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md013.md",
+      "errorDetail": "Expected: 80; Actual: 106",
+      "errorContext": null,
+      "errorRange": [
+        81,
+        26
+      ],
+      "fixInfo": null,
+      "severity": "error"
+    },
+    {
+      "lineNumber": 18,
+      "ruleNames": [
+        "MD013",
+        "line-length"
+      ],
+      "ruleDescription": "Line length",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md013.md",
+      "errorDetail": "Expected: 80; Actual: 108",
+      "errorContext": null,
+      "errorRange": [
+        81,
+        28
+      ],
+      "fixInfo": null,
+      "severity": "error"
+    },
+    {
+      "lineNumber": 22,
+      "ruleNames": [
+        "MD013",
+        "line-length"
+      ],
+      "ruleDescription": "Line length",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md013.md",
+      "errorDetail": "Expected: 80; Actual: 108",
+      "errorContext": null,
+      "errorRange": [
+        81,
+        28
+      ],
+      "fixInfo": null,
+      "severity": "error"
+    },
+    {
+      "lineNumber": 25,
+      "ruleNames": [
+        "MD013",
+        "line-length"
+      ],
+      "ruleDescription": "Line length",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md013.md",
+      "errorDetail": "Expected: 80; Actual: 112",
+      "errorContext": null,
+      "errorRange": [
+        81,
+        32
+      ],
+      "fixInfo": null,
+      "severity": "error"
+    },
+    {
+      "lineNumber": 27,
+      "ruleNames": [
+        "MD013",
+        "line-length"
+      ],
+      "ruleDescription": "Line length",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md013.md",
+      "errorDetail": "Expected: 80; Actual: 118",
+      "errorContext": null,
+      "errorRange": [
+        81,
+        38
+      ],
+      "fixInfo": null,
+      "severity": "error"
+    }
+  ],
+  "fixed": [
+    "# Long Lines Math Blocks Default",
+    "",
+    "Text text text text text text text text text text text text text text text text text {MD013}",
+    "",
+    "$$",
+    "\\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma {MD013}",
+    "$$",
+    "",
+    "Text",
+    "$$",
+    "\\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma {MD013}",
+    "$$",
+    "Text",
+    "",
+    "- Item",
+    "",
+    "  $$",
+    "  \\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma {MD013}",
+    "  $$",
+    "",
+    "> $$",
+    "> \\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma {MD013}",
+    "> $$",
+    "",
+    "$$ \\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma $$ {MD013}",
+    "",
+    "Text $\\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma$ text {MD013}",
+    ""
+  ]
+}
+`;
+
+exports[`markdownlint-test-scenarios.mjs > long-lines-math-blocks.md 1`] = `
+{
+  "errors": [
+    {
+      "lineNumber": 3,
+      "ruleNames": [
+        "MD013",
+        "line-length"
+      ],
+      "ruleDescription": "Line length",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md013.md",
+      "errorDetail": "Expected: 80; Actual: 92",
+      "errorContext": null,
+      "errorRange": [
+        81,
+        12
+      ],
+      "fixInfo": null,
+      "severity": "error"
+    },
+    {
+      "lineNumber": 25,
+      "ruleNames": [
+        "MD013",
+        "line-length"
+      ],
+      "ruleDescription": "Line length",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md013.md",
+      "errorDetail": "Expected: 80; Actual: 112",
+      "errorContext": null,
+      "errorRange": [
+        81,
+        32
+      ],
+      "fixInfo": null,
+      "severity": "error"
+    },
+    {
+      "lineNumber": 27,
+      "ruleNames": [
+        "MD013",
+        "line-length"
+      ],
+      "ruleDescription": "Line length",
+      "ruleInformation": "https://github.com/DavidAnson/markdownlint/blob/v0.0.0/doc/md013.md",
+      "errorDetail": "Expected: 80; Actual: 118",
+      "errorContext": null,
+      "errorRange": [
+        81,
+        38
+      ],
+      "fixInfo": null,
+      "severity": "error"
+    }
+  ],
+  "fixed": [
+    "# Long Lines Math Blocks",
+    "",
+    "Text text text text text text text text text text text text text text text text text {MD013}",
+    "",
+    "$$",
+    "\\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma",
+    "$$",
+    "",
+    "Text",
+    "$$",
+    "\\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma",
+    "$$",
+    "Text",
+    "",
+    "- Item",
+    "",
+    "  $$",
+    "  \\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma",
+    "  $$",
+    "",
+    "> $$",
+    "> \\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma",
+    "> $$",
+    "",
+    "$$ \\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma $$ {MD013}",
+    "",
+    "Text $\\\\sum_{i=1}^{n} a_i x_i + \\\\sum_{j=1}^{m} b_j y_j + \\\\sum_{k=1}^{p} c_k z_k = \\\\alpha + \\\\beta + \\\\gamma$ text {MD013}",
+    "",
+    "<!-- markdownlint-configure-file {",
+    "  \\"line-length\\": {",
+    "    \\"math_blocks\\": false",
+    "  }",
+    "} -->",
+    ""
+  ]
+}
+`;
+
 exports[`markdownlint-test-scenarios.mjs > long-lines-negative-line-length.md 1`] = `
 {
   "errors": [],

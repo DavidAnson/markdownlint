@@ -73,6 +73,8 @@ MD013:
   code_blocks: true
   # Include tables
   tables: true
+  # Include math blocks
+  math_blocks: true
   # Include headings
   headings: true
   # Strict length checking

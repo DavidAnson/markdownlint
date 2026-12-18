@@ -906,6 +906,11 @@
               "type": "boolean",
               "default": true
             },
+            "math_blocks": {
+              "description": "Include math blocks",
+              "type": "boolean",
+              "default": true
+            },
             "headings": {
               "description": "Include headings",
               "type": "boolean",
@@ -981,6 +986,11 @@
             },
             "tables": {
               "description": "Include tables",
+              "type": "boolean",
+              "default": true
+            },
+            "math_blocks": {
+              "description": "Include math blocks",
               "type": "boolean",
               "default": true
             },
