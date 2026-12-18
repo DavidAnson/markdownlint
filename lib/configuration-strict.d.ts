@@ -454,6 +454,10 @@ export interface ConfigurationStrict {
          */
         tables?: boolean;
         /**
+         * Include math blocks
+         */
+        math_blocks?: boolean;
+        /**
          * Include headings
          */
         headings?: boolean;
@@ -501,6 +505,10 @@ export interface ConfigurationStrict {
          * Include tables
          */
         tables?: boolean;
+        /**
+         * Include math blocks
+         */
+        math_blocks?: boolean;
         /**
          * Include headings
          */

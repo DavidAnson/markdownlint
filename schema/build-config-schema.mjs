@@ -248,6 +248,12 @@ for (const rule of rules) {
         "default": true
       };
       // @ts-ignore
+      subscheme.properties.math_blocks = {
+        "description": "Include math blocks",
+        "type": "boolean",
+        "default": true
+      };
+      // @ts-ignore
       subscheme.properties.headings = {
         "description": "Include headings",
         "type": "boolean",
