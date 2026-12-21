@@ -93,7 +93,7 @@
     "eslint-plugin-unicorn": "80.0.0",
     "eslint": "10.16.0",
     "gemoji": "8.1.0",
-    "globby": "16.2.4",
+    "globby": "17.0.0",
     "js-yaml": "5.5.1",
     "json-schema-to-typescript": "16.0.0",
     "json-stringify-safe": "5.0.1",
