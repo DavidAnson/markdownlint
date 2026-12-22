@@ -91,7 +91,7 @@
     "eslint-plugin-redos": "4.6.2",
     "eslint-plugin-regexp": "3.3.3",
     "eslint-plugin-unicorn": "80.0.0",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "gemoji": "8.1.0",
     "globby": "17.0.0",
     "js-yaml": "5.6.0",
