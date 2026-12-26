@@ -5,8 +5,6 @@ import { lint } from "markdownlint/promise";
 
 const lintResults = await lint(workerData);
 // @ts-ignore
-parentPort
-  // eslint-disable-next-line unicorn/require-post-message-target-origin
-  .postMessage(lintResults);
+parentPort.postMessage(lintResults);
 // eslint-disable-next-line n/no-process-exit
 process.exit();

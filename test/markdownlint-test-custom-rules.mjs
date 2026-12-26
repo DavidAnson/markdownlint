@@ -170,7 +170,7 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
       },
       markdownItFactory
     };
-    lintAsync(options, function callback(err, actualResult) {
+    lintAsync(options, function callback(err, actualResult = {}) {
       t.assert.equal(err, null);
       const expectedResult = {
         [customRulesMd]: {
@@ -181,7 +181,7 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
           "letters-E-X": [ 7 ]
         }
       };
-      t.assert.deepEqual(convertToResultVersion0(actualResult || {}), expectedResult);
+      t.assert.deepEqual(convertToResultVersion0(actualResult), expectedResult);
       resolve();
     });
   }));
@@ -199,7 +199,7 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
         "string": "# Text\n\n---\n\nText ✅\n"
       }
     };
-    lintAsync(options, function callback(err, actualResult) {
+    lintAsync(options, function callback(err, actualResult = {}) {
       t.assert.equal(err, null);
       const expectedResult = {
         "string": {
@@ -207,7 +207,7 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
           "sample-rule": [ 3 ]
         }
       };
-      t.assert.deepEqual(convertToResultVersion0(actualResult || {}), expectedResult);
+      t.assert.deepEqual(convertToResultVersion0(actualResult), expectedResult);
       resolve();
     });
   }));

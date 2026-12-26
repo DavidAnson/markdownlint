@@ -43,8 +43,7 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
     t.assert.deepEqual(
       resolveModule(
         "./rules/node_modules/markdownlint-rule-sample-module",
-        // import.meta.dirname is needed because require.resolve is relative to this
-        // file while resolveModule is relative to resolve-module.cjs
+        // import.meta.dirname is needed because require.resolve is relative to this file while resolveModule is relative to resolve-module.cjs
         [ import.meta.dirname ]
       ),
       require.resolve(
