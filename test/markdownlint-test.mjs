@@ -110,7 +110,7 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
         "MD041": false
       }
     };
-    lintAsync(options, function callback(err, actualResult) {
+    lintAsync(options, function callback(err, actualResult = {}) {
       t.assert.equal(err, null);
       const expectedResult = {
         "cr": { "MD018": [ 3 ] },
@@ -118,7 +118,7 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
         "crlf": { "MD018": [ 3 ] },
         "mixed": { "MD018": [ 3 ] }
       };
-      t.assert.deepEqual(convertToResultVersion0(actualResult || {}), expectedResult);
+      t.assert.deepEqual(convertToResultVersion0(actualResult), expectedResult);
       resolve();
     });
   }));
@@ -724,12 +724,12 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
         "default": false,
         "MD010": true
       }
-    }, function callback(err, result) {
+    }, function callback(err, result = {}) {
       t.assert.equal(err, null);
       const expectedResult = {
         "content": { "MD010": [ 2 ] }
       };
-      t.assert.deepEqual(convertToResultVersion0(result || {}), expectedResult);
+      t.assert.deepEqual(convertToResultVersion0(result), expectedResult);
       resolve();
     });
   }));
@@ -774,14 +774,14 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
         ].join("\n")
       },
       "noInlineConfig": true
-    }, function callback(err, result) {
+    }, function callback(err, result = {}) {
       t.assert.equal(err, null);
       const expectedResult = {
         "content": {
           "MD010": [ 3, 7, 11 ]
         }
       };
-      t.assert.deepEqual(convertToResultVersion0(result || {}), expectedResult);
+      t.assert.deepEqual(convertToResultVersion0(result), expectedResult);
       resolve();
     });
   }));
@@ -1166,6 +1166,7 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
     // @ts-ignore
     const ajv = new Ajv(ajvOptions);
     const validateSchema = ajv.compile(configSchema);
+    // eslint-disable-next-line unicorn/no-two-element-array-literal-loop
     for (const allowed of [ true, {} ]) {
       t.assert.equal(
         validateSchema({ "property": allowed }),
@@ -1173,6 +1174,7 @@ test.suite(import.meta.url.replace(/^.*?\/(?<name>[^/]*)$/u, "$<name>"), () => {
         `Unknown property value ${allowed} blocked`
       );
     }
+    // eslint-disable-next-line unicorn/no-two-element-array-literal-loop
     for (const blocked of [ 2, "string" ]) {
       t.assert.equal(
         validateSchema({ "property": blocked }),

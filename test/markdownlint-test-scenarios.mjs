@@ -29,8 +29,7 @@ function createTestForFile(file) {
       .then((params) => {
         const [ content, results ] = params;
         // Canonicalize version number
-        const errors = results[file]
-          .filter((error) => !!error.ruleInformation);
+        const errors = results[file].filter((error) => error.ruleInformation);
         for (const error of errors) {
           error.ruleInformation =
             // @ts-ignore
@@ -97,7 +96,7 @@ function createTestForFile(file) {
             "input": fixed
           }
         }).then((fixedResults) => {
-          const unfixed = fixedResults.input.filter((error) => !!error.fixInfo);
+          const unfixed = fixedResults.input.filter((error) => error.fixInfo);
           t.assert.deepEqual(unfixed, [], "Fixable error(s) not fixed.");
         });
       })

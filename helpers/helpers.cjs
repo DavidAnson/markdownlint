@@ -221,7 +221,6 @@ module.exports.clearHtmlCommentText = function clearHtmlCommentText(/** @type {s
         const clearedContent = content
           // eslint-disable-next-line unicorn/no-unsafe-string-replacement
           .replace(notSpaceCrLfRe, safeCommentCharacter)
-          // eslint-disable-next-line unicorn/no-unsafe-string-replacement
           .replace(trailingSpaceRe, replaceTrailingSpace);
         text =
           text.slice(0, i + htmlCommentBegin.length) +
@@ -708,9 +707,9 @@ module.exports.convertToResultVersion2 = function convertToResultVersion2(result
  * @param {LintResults|undefined} lintResults Lint results.
  * @returns {string[]} Lint error strings.
  */
-module.exports.formatLintResults = function formatLintResults(lintResults) {
+module.exports.formatLintResults = function formatLintResults(lintResults = {}) {
   const results = [];
-  const entries = Object.entries(lintResults || {});
+  const entries = Object.entries(lintResults);
   entries.sort((a, b) => a[0].localeCompare(b[0]));
   for (const [ source, lintErrors ] of entries) {
     for (const lintError of lintErrors) {
