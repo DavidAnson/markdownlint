@@ -108,7 +108,7 @@
     "terser-webpack-plugin": "5.6.1",
     "typescript": "7.0.2",
     "webpack-cli": "7.3.3",
-    "webpack": "5.113.0"
+    "webpack": "5.114.0"
   },
   "keywords": [
     "markdown",
